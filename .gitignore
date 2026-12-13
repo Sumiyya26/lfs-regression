@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+# Survey microdata: never commit (each member downloads it from PBS)
+data/raw/*
+data/processed/*
+data/external/*
+!data/*/.gitkeep
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

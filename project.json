@@ -1,0 +1,17 @@
+{
+  "title": "From Classical to High-Dimensional and Hierarchical Regression Using Pakistan's 2024-25 Labour Force Survey",
+  "course": "STAT-824 Linear Models and Regression Analysis, NUST",
+  "authors": ["Sumiyya Zahoor Ch", "Abdullah"],
+  "data": {
+    "source": "Pakistan Bureau of Statistics",
+    "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/LFS-2024-25-STATA.zip"
+  },
+  "random_seed": 824,
+  "phases": [
+    "1: simple, multiple and nonlinear regression",
+    "2: diagnostics and influence",
+    "3: ANOVA and model selection",
+    "4: GLMs",
+    "5: regularization, mixed effects, Bayesian"
+  ]
+}
